@@ -2,16 +2,68 @@ namespace ScheduleManagement;
 
 public class TaskSchedule : ScheduleItem
 {
-    private DateTime _deadline;
+    private DateOnly _deadline;
     private int _progress;
     private string _taskStatus;
     private string _assignedTo;
 
-    public TaskSchedule(int id, string title, string description, string startDate, string endDate, string startTime, string endTime, string priority, string createAt, string updatedAt, string isCompleted, DateTime deadline, int progress, string taskStatus, string assignedTo) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
+    public TaskSchedule(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, string isCompleted, DateOnly deadline, int progress, string taskStatus, string assignedTo) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
     {
         this._deadline = deadline;
         this._progress = progress;
         this._taskStatus = taskStatus;
         this._assignedTo = assignedTo;
     }
+    public DateOnly Deadline
+    {
+        get { return _deadline; }
+        set { _deadline = value; }
+    }
+    
+    public int Progress
+    {
+        get { return _progress; }
+        set
+        {
+            if (value >= 0 && value <= 100)
+            {
+                _progress = value;
+            } 
+            else
+                {
+                throw new ArgumentException("프로그래스는 무조건 0 이상 100 이하 정수여야 합니다.");
+                }
+        }
+    }
+    
+    public string TaskStatus
+    {
+        get { return _taskStatus; }
+        set
+        {
+            if (value != "TODO" && value != "IN_PROGRESS" && value != "DONE")
+            {
+                throw new ArgumentException("허용되지 않는 단어입니다. TODO, IN_PROGRESS, DONE만 입력하세요.");
+            }
+            _taskStatus = value;
+        } 
+    }
+    public string AssignedTo
+    {
+        get { return _assignedTo; }
+    }
+
+    public override void DisplayInfo()
+    {
+        base.DisplayInfo();
+        Console.WriteLine("=====deadline=====");
+        Console.WriteLine(Deadline);
+        Console.WriteLine("=====progress======");
+        Console.WriteLine(Progress);
+        Console.WriteLine("======taskStatus=====");
+        Console.WriteLine(TaskStatus);
+        Console.WriteLine("======assignedTo=====");
+        Console.WriteLine(AssignedTo);
+    }
+    
 }

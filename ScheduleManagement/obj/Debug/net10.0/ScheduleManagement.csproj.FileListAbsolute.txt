@@ -1,0 +1,15 @@
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/obj/Debug/net10.0/ScheduleManagement.GeneratedMSBuildEditorConfig.editorconfig
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/obj/Debug/net10.0/ScheduleManagement.AssemblyInfoInputs.cache
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/obj/Debug/net10.0/ScheduleManagement.AssemblyInfo.cs
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/obj/Debug/net10.0/ScheduleManagement.csproj.CoreCompileInputs.cache
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/obj/Debug/net10.0/ScheduleManagement.sourcelink.json
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/bin/Debug/net10.0/ScheduleManagement
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/bin/Debug/net10.0/ScheduleManagement.deps.json
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/bin/Debug/net10.0/ScheduleManagement.runtimeconfig.json
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/bin/Debug/net10.0/ScheduleManagement.dll
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/bin/Debug/net10.0/ScheduleManagement.pdb
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/obj/Debug/net10.0/ScheduleManagement.dll
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/obj/Debug/net10.0/refint/ScheduleManagement.dll
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/obj/Debug/net10.0/ScheduleManagement.pdb
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/obj/Debug/net10.0/ScheduleManagement.genruntimeconfig.cache
+/Users/inrjin/RiderProjects/ScheduleManagement/ScheduleManagement/obj/Debug/net10.0/ref/ScheduleManagement.dll

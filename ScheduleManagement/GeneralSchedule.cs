@@ -6,11 +6,37 @@ public class GeneralSchedule : ScheduleItem
     private string _place;
     private string _memo;
 
-    public GeneralSchedule(int id, string title, string description, string startDate, string endDate, string startTime, string endTime, string priority, string createAt, string updatedAt, string isCompleted, string category, string place, string memo) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
+    public GeneralSchedule(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, string isCompleted, string category, string place, string memo) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
     {
         _category = category;
         _place = place;
         _memo = memo;
     }
     
+    public string Category
+    {
+        get { return _category; }
+        set { _category = value; }
+    }
+    public string Place
+    {
+        get { return _place; }
+        set { _place = value; }
+    }
+    public string Memo
+    {
+        get { return _memo; }
+        set { _memo = value; }
+    }
+
+    public override void DisplayInfo()
+    {
+        base.DisplayInfo();
+        Console.WriteLine("=====Category=====");
+        Console.WriteLine(Category);
+        Console.WriteLine("======Place=====");
+        Console.WriteLine(Place);
+        Console.WriteLine("======Memo=====");
+        Console.WriteLine(Memo);
+    }
 }
