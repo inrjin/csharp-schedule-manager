@@ -1,4 +1,4 @@
-    namespace ScheduleManagement;
+    namespace ScheduleManagement_STL;
 
 
         public class ScheduleItem
@@ -13,9 +13,9 @@
             private string _priority;
             private string _createAt;
             private string _updatedAt;
-            private string _isCompleted;    
+            private bool _isCompleted;    
 
-            public ScheduleItem(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, string isCompleted)
+            public ScheduleItem(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, bool isCompleted)
             {
                 _id = id;
                 _title = title;
@@ -40,7 +40,14 @@
             public string Title
             {
                 get => _title;
-                set => _title = value ?? throw new ArgumentNullException(nameof(value));
+                set
+                {
+                    if (string.IsNullOrWhiteSpace(value))
+                    {
+                        throw new Exception("제목은 비어 있을 수 없습니다.");
+                    }
+                    _title = value;
+                }
             }
 
             public string Description
@@ -98,12 +105,26 @@
                 set => _updatedAt = value ?? throw new ArgumentNullException(nameof(value));
             }
 
-            public string IsCompleted
+            public bool IsCompleted
             {
                 get => _isCompleted;
-                set => _isCompleted = value ?? throw new ArgumentNullException(nameof(value));
+                set => _isCompleted = value;
             }
-
+            
+            public virtual string GetScheduleType()
+            {
+                return "일정";
+            }
+            
+            public virtual void MarkAsCompleted()
+            {
+                _isCompleted = true;
+            }
+            
+            public virtual void NotifyUser()
+            {
+                Console.WriteLine("이 일정은 알림 대상이 아닙니다.");
+            }
 
             public virtual void DisplayInfo()
             {
@@ -117,6 +138,10 @@
                 Console.WriteLine(_startDate);
                 Console.WriteLine("=====endDate=====");
                 Console.WriteLine(_endDate);
+                Console.WriteLine("=====startTime=====");
+                Console.WriteLine(_startTime);
+                Console.WriteLine("=====endTime=====");
+                Console.WriteLine(_endTime);
                 Console.WriteLine("=====priority=====");
                 Console.WriteLine(_priority);
                 Console.WriteLine("=====createAt=");

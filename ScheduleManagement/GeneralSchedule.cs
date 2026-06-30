@@ -1,4 +1,4 @@
-namespace ScheduleManagement;
+namespace ScheduleManagement_STL;
 
 public class GeneralSchedule : ScheduleItem
 {
@@ -6,7 +6,7 @@ public class GeneralSchedule : ScheduleItem
     private string _place;
     private string _memo;
 
-    public GeneralSchedule(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, string isCompleted, string category, string place, string memo) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
+    public GeneralSchedule(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, bool isCompleted, string category, string place, string memo) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
     {
         _category = category;
         _place = place;
@@ -27,6 +27,11 @@ public class GeneralSchedule : ScheduleItem
     {
         get { return _memo; }
         set { _memo = value; }
+    }
+    
+    public override string GetScheduleType()
+    {
+        return "일반 일정";
     }
 
     public override void DisplayInfo()

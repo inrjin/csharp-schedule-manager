@@ -1,13 +1,13 @@
-namespace ScheduleManagement;
+namespace ScheduleManagement_STL;
 
 public class ReminderSchedule : ScheduleItem
 {
     private string _reminderTime;
     private string _reminderMessage;
     private string _notificationType;
-    private string _isReminderSent;
+    private bool _isReminderSent;
 
-    public ReminderSchedule(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, string isCompleted, string reminderTime, string reminderMessage, string notificationType, string isReminderSent) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
+    public ReminderSchedule(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, bool isCompleted, string reminderTime, string reminderMessage, string notificationType, bool isReminderSent) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
     {
         _reminderTime = reminderTime;
         _reminderMessage = reminderMessage;
@@ -39,10 +39,21 @@ public class ReminderSchedule : ScheduleItem
             _notificationType = value;
         } 
     }
-    public string IsReminderSent
+    public bool IsReminderSent
     {
         get { return _isReminderSent; }
         set { _isReminderSent = value; }
+    }
+
+    public override string GetScheduleType()
+    {
+        return "알림 일정";
+    }
+
+    public override void NotifyUser()
+    {
+        Console.WriteLine(ReminderMessage);
+        IsReminderSent = true;
     }
 
     public override void DisplayInfo()

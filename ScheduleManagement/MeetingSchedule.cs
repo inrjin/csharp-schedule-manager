@@ -1,4 +1,4 @@
-namespace ScheduleManagement;
+namespace ScheduleManagement_STL;
 
 public class MeetingSchedule : ScheduleItem
 {
@@ -8,12 +8,12 @@ public class MeetingSchedule : ScheduleItem
     private string _host;
 
 
-    public MeetingSchedule(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, string isCompleted, string location, string participant, string agenda, string host) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
+    public MeetingSchedule(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, bool isCompleted, string location, string participant, string agenda, string host) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
     {
-        this._location = location;
-        this._participant = participant;
-        this._agenda = agenda;
-        this._host = host;
+        _location = location;
+        _participant = participant;
+        _agenda = agenda;
+        _host = host;
     }
 
     public string Location
@@ -37,6 +37,12 @@ public class MeetingSchedule : ScheduleItem
     public string Host
     {
         get { return _host; }
+        set { _host = value; }
+    }
+
+    public override string GetScheduleType()
+    {
+        return "회의 일정";
     }
 
     public override void DisplayInfo()

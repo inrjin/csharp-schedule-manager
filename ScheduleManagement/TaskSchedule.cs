@@ -1,4 +1,4 @@
-namespace ScheduleManagement;
+namespace ScheduleManagement_STL;
 
 public class TaskSchedule : ScheduleItem
 {
@@ -6,13 +6,14 @@ public class TaskSchedule : ScheduleItem
     private int _progress;
     private string _taskStatus;
     private string _assignedTo;
+    
 
-    public TaskSchedule(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, string isCompleted, DateOnly deadline, int progress, string taskStatus, string assignedTo) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
+    public TaskSchedule(int id, string title, string description, DateOnly startDate, DateOnly endDate, TimeOnly startTime, TimeOnly endTime, string priority, string createAt, string updatedAt, bool isCompleted, DateOnly deadline, int progress, string taskStatus, string assignedTo) : base(id, title, description, startDate, endDate, startTime, endTime, priority, createAt, updatedAt, isCompleted)
     {
-        this._deadline = deadline;
-        this._progress = progress;
-        this._taskStatus = taskStatus;
-        this._assignedTo = assignedTo;
+        _deadline = deadline;
+        _progress = progress;
+        _taskStatus = taskStatus;
+        _assignedTo = assignedTo;
     }
     public DateOnly Deadline
     {
@@ -30,9 +31,9 @@ public class TaskSchedule : ScheduleItem
                 _progress = value;
             } 
             else
-                {
+            {
                 throw new ArgumentException("프로그래스는 무조건 0 이상 100 이하 정수여야 합니다.");
-                }
+            }
         }
     }
     
@@ -51,6 +52,19 @@ public class TaskSchedule : ScheduleItem
     public string AssignedTo
     {
         get { return _assignedTo; }
+        set { _assignedTo = value; }
+    }
+
+    public override string GetScheduleType()
+    {
+        return "할 일 일정";
+    }
+    
+    public override void MarkAsCompleted()
+    {
+        base.MarkAsCompleted();
+        Progress = 100;
+        TaskStatus = "DONE";
     }
 
     public override void DisplayInfo()

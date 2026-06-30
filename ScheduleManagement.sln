@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleManagement", "ScheduleManagement\ScheduleManagement.csproj", "{74FBDA2E-3F1B-45CC-8378-C3B457312A2D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleManagement_STL", "ScheduleManagement_STL\ScheduleManagement_STL.csproj", "{F5A1989F-1215-42C3-8587-8231EDFC6E21}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{74FBDA2E-3F1B-45CC-8378-C3B457312A2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{74FBDA2E-3F1B-45CC-8378-C3B457312A2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{74FBDA2E-3F1B-45CC-8378-C3B457312A2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F5A1989F-1215-42C3-8587-8231EDFC6E21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5A1989F-1215-42C3-8587-8231EDFC6E21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5A1989F-1215-42C3-8587-8231EDFC6E21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5A1989F-1215-42C3-8587-8231EDFC6E21}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
