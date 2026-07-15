@@ -1,4 +1,4 @@
-namespace ScheduleManagement_STL;
+namespace ScheduleManagement_GenericCollection;
 
 public class GeneralSchedule : ScheduleItem
 {

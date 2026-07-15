@@ -2,7 +2,7 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleManagement", "ScheduleManagement\ScheduleManagement.csproj", "{74FBDA2E-3F1B-45CC-8378-C3B457312A2D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleManagement_STL", "ScheduleManagement_STL\ScheduleManagement_STL.csproj", "{F5A1989F-1215-42C3-8587-8231EDFC6E21}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleManagement_GenericCollection", "ScheduleManagement_GenericCollection\ScheduleManagement_GenericCollection.csproj", "{F5A1989F-1215-42C3-8587-8231EDFC6E21}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
